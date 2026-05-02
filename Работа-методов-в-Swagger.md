@@ -1,1 +1,0 @@
-[Работа методов в Swagger](https://editor.swagger.io/)
