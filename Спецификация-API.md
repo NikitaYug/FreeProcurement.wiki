@@ -9,3 +9,4 @@
 * [Сформировать лот из утверждённых заявок](https://github.com/NikitaYug/FreeProcurement/wiki/Сформировать-лот-из-утверждённых-заявок)
 * [Получить список лотов](https://github.com/NikitaYug/FreeProcurement/wiki/Получить-список-лотов)
 * [Опубликовать лот (запустить закупку)](https://github.com/NikitaYug/FreeProcurement/wiki/Опубликовать-лот-(запустить-закупку))
+* [Работа методов в Swagger](https://editor.swagger.io/)
