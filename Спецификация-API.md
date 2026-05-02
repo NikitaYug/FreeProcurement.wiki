@@ -6,3 +6,4 @@
 
 * [Создание заявки](https://github.com/NikitaYug/FreeProcurement/wiki/Создание-заявки#1-создание-заявки-requests)
 * [Отправить заявку на согласование](https://github.com/NikitaYug/FreeProcurement/wiki/Отправить-заявку-на-согласование)
+* [Сформировать лот из утверждённых заявок](https://github.com/NikitaYug/FreeProcurement/wiki/Сформировать-лот-из-утверждённых-заявок)
